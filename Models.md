@@ -2,7 +2,7 @@
 
 ***
 ## Mainapp
-
+Текст
 ## Authapp
 ### class StatusUser
 Текст
